@@ -1,0 +1,124 @@
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #1e2b29;
+  background: #f5f7f6;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 86% 0%, rgba(198, 222, 211, 0.34), transparent 30rem),
+    #f5f7f6;
+}
+
+.page-width {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.topbar {
+  min-height: 76px;
+  border-bottom: 1px solid rgba(220, 229, 224, 0.85);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+}
+
+.brand-mark {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 12px;
+  color: #fff;
+  background: #155e52;
+}
+
+.hero-panel {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e4ece8;
+  background: linear-gradient(118deg, #fff 20%, #f1f7f4 100%);
+}
+
+.hero-panel::after {
+  position: absolute;
+  right: -52px;
+  bottom: -132px;
+  width: 340px;
+  height: 340px;
+  border: 1px solid rgba(21, 94, 82, 0.08);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 32px rgba(21, 94, 82, 0.025),
+    0 0 0 64px rgba(21, 94, 82, 0.02);
+  content: '';
+  pointer-events: none;
+}
+
+.search-input .MuiOutlinedInput-root {
+  min-height: 54px;
+  border-radius: 11px;
+  background: #fff;
+}
+
+.result-card {
+  border: 1px solid #e4ebe7;
+  box-shadow: 0 8px 26px rgba(35, 54, 47, 0.035);
+}
+
+.section-value {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 42px minmax(0, 1fr);
+  align-items: stretch;
+}
+
+.mapping-arrow {
+  display: grid;
+  place-items: center;
+  color: #8ca29a;
+}
+
+@media (max-width: 760px) {
+  .page-width {
+    width: min(100% - 32px, 600px);
+  }
+
+  .topbar {
+    min-height: 68px;
+  }
+
+  .result-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .mapping-arrow {
+    height: 20px;
+    transform: rotate(90deg);
+  }
+}
